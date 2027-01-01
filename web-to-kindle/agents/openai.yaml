@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web to Kindle"
+  short_description: "将网页保存为 PDF，转换为 EPUB 并通过 Gmail 发送到 Kindle"
+  default_prompt: "用 $web-to-kindle 将这个网页转换成 EPUB 并发送到我的 Kindle。"
